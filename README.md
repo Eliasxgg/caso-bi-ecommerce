@@ -12,6 +12,14 @@ Analicé el recorrido de compra de un e-commerce simulado para identificar dónd
 
 > **Aclaración sobre NizeStore y la actividad académica:** la actividad de la materia **Inteligencia de Negocios** requería tomar una empresa real como referencia y plantear un problema ficticio de BI para analizarlo y proponer soluciones. Elegimos NizeStore para ese ejercicio. El problema de abandono, los clientes, las operaciones y las cifras del caso son simulados: **no describen la situación real de NizeStore**. El prototipo reproduce referencias de su identidad visual y catálogo únicamente para representar ese escenario educativo. No pretende suplantar a la tienda, vender en su nombre, apropiarse de su marca o recursos, ni comercializarlos. Este proyecto no está afiliado a NizeStore ni presenta esos recursos como creación propia; sus derechos corresponden a sus respectivos titulares.
 
+## Utilidad del caso y aporte que puedo respaldar
+
+Este análisis puede ayudar a un equipo comercial a decidir qué revisar antes de cambiar una promoción: localizar la etapa con más abandonos, comparar segmentos y proponer pruebas sobre checkout o envío. Mi aporte inicial es preparar la información y explicar los indicadores; la simulación no demuestra un aumento de conversión ni permite fijar por sí sola un umbral rentable.
+
+**Tareas y base técnica:** Practiqué SQL básico, tablas y relaciones para consultar y extraer registros; conecté Power BI a PostgreSQL e importé CSV. Power Query permitió preparar tipos, fechas e importes; DAX, explicitar qué cuenta cada indicador. Esta base me permite apoyar reportes comparables y explicar sus límites: granularidad, denominadores y asociación frente a causalidad.
+
+**Cómo contrastarlo:** El caso incluye dos informes, nueve capturas, ejemplos DAX y agregados para contrastar el análisis. En el histórico simulado, 10,107 de los 14,245 carritos con algún abandono registraron su último abandono en checkout: 70.95 %. Consulta también la participación y las limitaciones documentadas en este repositorio.
+
 ## El caso en cifras
 
 Corte de los agregados locales: **21/11/2026**, origen **HISTORICO_SIMULADO**. Operaciones generadas entre enero de 2024 y el 13/10/2026; no son datos comerciales reales.
